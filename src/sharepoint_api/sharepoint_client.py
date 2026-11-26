@@ -41,7 +41,7 @@ class SharePointClient:
             config_site = config.get(self.site, {})
         else:
             config_azure = st.secrets.get("azure", {})
-            config_site = st.secrets.get("azure", {})
+            config_site = st.secrets.get(self.site, {})
 
         self.tenant_id = config_azure["tenant_id"]
         self.client_id = config_azure["client_id"]
